@@ -1,0 +1,93 @@
+# Ukrainian strings for the module's own screens.
+#
+# `[module]` is read by the *host* for the card and the tab; everything else is
+# read by the module for its own screens.
+
+[module]
+title = "Пристрої парку"
+description = "Показує пристрої на хостах парку CrowdStrike через RTR — і те, що під'єднане зараз, і те, що було під'єднане будь-коли, для кожного хоста."
+
+[ui]
+title = "Пристрої парку"
+subtitle = "Усі пристрої парку — під'єднані зараз і будь-коли раніше — зчитані з кожного хоста через RTR."
+fetch_hosts = "Отримати хости"
+scan_selected = "Сканувати вибрані"
+scan_all = "Сканувати всі"
+stop = "Зупинити"
+search = "Пошук"
+search_hint = "хост, виробник, серійний номер…"
+filter = "Фільтрувати"
+reachable = "Доступні хости ({n}) — позначте ті, які сканувати"
+no_reachable = "Доступних хостів немає. Для RTR хост має бути в мережі."
+scanned = "Проскановано ({n}) — подвійний клік на хості відкриє його пристрої"
+open_devices = "Відкрити пристрої"
+not_scanned = "Не проскановано ({n})"
+col_host = "Хост"
+col_why = "Причина"
+col_devices = "Пристроїв"
+col_now = "Під'єднано зараз"
+col_before = "Раніше"
+shown_of = "показано {shown} з {total}"
+
+[host]
+unknown = "Цього хоста немає в останньому скануванні."
+summary = "Пристроїв: {n} — під'єднано зараз: {now}, раніше: {before}"
+connected = "Під'єднані зараз ({n})"
+previously = "Під'єднані раніше ({n})"
+nothing_attached = "Нічого не під'єднано."
+nothing_history = "В історії порожньо."
+nothing_matches = "Нічого не знайдено."
+
+[device]
+about = "Про пристрій"
+gone = "Цього пристрою вже немає в останньому скануванні."
+unnamed = "(пристрій без назви)"
+is_connected = "Під'єднано зараз"
+was_connected = "Було під'єднано раніше"
+host = "Хост"
+category = "Категорія"
+type = "Тип"
+id = "Ідентифікатор"
+vendor = "Виробник"
+product = "Продукт"
+serial = "Серійний номер"
+falcon_id = "Ідентифікатор хоста Falcon"
+window = "Пристрій"
+
+[col]
+category = "Категорія"
+type = "Тип"
+id = "Ідентифікатор"
+vendor = "Виробник"
+product = "Продукт"
+serial = "Серійний номер"
+
+[state]
+queued = "очікує"
+scanning = "сканування…"
+done = "готово"
+failed = "помилка"
+stopped = "зупинено"
+skipped = "ОС не підтримується"
+done_count = "пристроїв: {n}, зараз: {now}"
+failed_why = "помилка — {why}"
+
+[status]
+reachable = "Доступних хостів: {n}"
+fetch_failed = "не вдалося отримати список: {err}"
+none_selected = "не вибрано жодного хоста — позначте хоча б один"
+already_running = "сканування вже триває"
+starting = "сканування {n} хост(ів)…"
+progress = "сканування — {done} з {total} готово, пристроїв поки що: {items}"
+scanned = "проскановано хостів: {n}"
+devices = "пристроїв: {n}"
+failed = "з помилкою: {n}"
+stopped = "зупинено: {n}"
+unsupported = "не підтримується: {n}"
+stopping = "зупиняємо — хости, вже в роботі, завершаться"
+
+[note]
+present_unknown = "не вдалося визначити, що під'єднане зараз"
+truncated = "понад {n} пристроїв — список скорочено"
+no_history = "лише під'єднані зараз (у macOS історії немає)"
+empty = "хост не повідомив про жодні пристрої"
