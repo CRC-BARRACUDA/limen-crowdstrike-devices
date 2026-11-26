@@ -1,7 +1,7 @@
 [module]
 name = "crowdstrike-devices"
 display_name = "Fleet devices"
-version = "0.1.0"
+version = "0.2.0"
 language = "python"
 entry = "main.py"
 description = "List devices across CrowdStrike fleet hosts over RTR — everything connected now and everything ever connected, per host."
